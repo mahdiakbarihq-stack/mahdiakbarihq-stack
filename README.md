@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Mahdi Akbari 👋
 
-<!--
-**mahdiakbarihq-stack/mahdiakbarihq-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Developer | Open Source Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning programming and working toward becoming a developer who builds useful and practical software.
+
+🌱 Currently Learning
+
+- Programming fundamentals
+- Git and GitHub
+- Web development
+
+🎯 My Goals
+
+- Build useful projects.
+- Contribute to open-source projects.
+- Improve my programming skills.
+- Create tools that help people.
+
+🚀 My Journey
+
+Learning every day, building new things, and turning ideas into real projects.
+
+Thanks for visiting my profile! ⭐
